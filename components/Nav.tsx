@@ -13,7 +13,7 @@ const links = [
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
-  const [active, setActive] = useState("");
+  const [active, setActive] = useState("#about");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);

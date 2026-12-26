@@ -24,6 +24,13 @@ type DeployProject = {
 
 const deployed: DeployProject[] = [
   {
+    name: "입김 편지",
+    href: "https://ipgim.wlstmd.cloud",
+    desc: "김 서린 창문에 손가락으로 쓰는 편지. 받은 사람이 입김을 불면 글씨가 떠오른다.",
+    img: "/images/projects/live-ipgim.jpg",
+    tags: ["Next.js", "Canvas"],
+  },
+  {
     name: "Daily AI",
     href: "https://daily-ai.wlstmd.cloud",
     desc: "집중 타이머, AI 학습 로드맵, PDF/PPT 기반 AI 퀴즈 코치를 제공하는 개인용 생산성 앱. 웹은 Next.js, 네이티브 앱은 SwiftUI로 구성.",
