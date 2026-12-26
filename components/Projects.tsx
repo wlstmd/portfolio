@@ -88,14 +88,14 @@ const deployed: DeployProject[] = [
   },
   {
     name: "GBSWHS Github Registrar",
-    href: "https://notion.wlstmd.cloud/0fb7b6d3-7d82-454b-af8d-89f620dda756",
+    href: "https://github.com/GBSWHS/github-registrar-v2",
     desc: "학교 GitHub Organization에 학생을 안전하게 초대하는 시스템. 접속 IP를 학교 IP와 대조해, 교내 사용자만 GitHub OAuth로 가입할 수 있도록 구현.",
     img: "/images/projects/proj-gbswhs-registrar-hq.png",
     tags: ["NestJS", "GitHub OAuth"],
   },
   {
     name: "Marine Project",
-    href: "https://notion.wlstmd.cloud/1d57ed89-b6d1-80f6-95cd-fe5c0ee2cd25",
+    href: "https://github.com/wlstmd/marine-client",
     desc: "해양 레저 중 해파리 쏘임 사고를 줄이기 위해 카카오맵 API로 위험 지역을 시각화하고, 사용자가 직접 위험 지역을 신고할 수 있는 웹 서비스.",
     img: "/images/projects/proj-marine-hq.png",
     tags: ["JSP", "Oracle", "Kakao Map"],
