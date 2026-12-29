@@ -1,4 +1,5 @@
 const certs = [
+  { name: "Oracle Cloud Infrastructure Certified Foundations Associate", date: "2026.12" },
   { name: "정보처리기능사", date: "2023.09" },
   { name: "정보처리산업기사", date: "2024.12" },
   { name: "리눅스마스터", date: "2024.06" },
